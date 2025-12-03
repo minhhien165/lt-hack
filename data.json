@@ -1,0 +1,38 @@
+[
+  {
+    "ma_sv": "SV003",
+    "ten": "Sơn Nguyễn",
+    "toan": 7,
+    "ly": 8,
+    "hoa": 9,
+    "diem_tb": 8.0,
+    "xep_loai": "Giỏi"
+  },
+  {
+    "ma_sv": "SV001",
+    "ten": "Lê Văn B",
+    "toan": 10,
+    "ly": 9,
+    "hoa": 0,
+    "diem_tb": 6.33,
+    "xep_loai": "Trung Bình"
+  },
+  {
+    "ma_sv": "SV004",
+    "ten": "Lê Văn Luyện",
+    "toan": 9,
+    "ly": 4,
+    "hoa": 6,
+    "diem_tb": 6.33,
+    "xep_loai": "Trung Bình"
+  },
+  {
+    "ma_sv": "SV002",
+    "ten": "Lê Văn Nam",
+    "toan": 8,
+    "ly": 9,
+    "hoa": 1,
+    "diem_tb": 6.0,
+    "xep_loai": "Trung Bình"
+  }
+]
